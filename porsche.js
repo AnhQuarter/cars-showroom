@@ -1,0 +1,158 @@
+const swiperWrapper = document.querySelector('.swiper-wrapper');
+
+const storySlides = [
+    {
+        image: '/Porsche/IMG_6688.jpg',
+        title: 'GT2 RS. Every limit can be surpassed.',
+        content: 'GT2 RS. Every limit can be surpassed.'
+    },
+    {
+        image: '/Porsche/IMG_6691.jpg',
+        title: 'GT2 RS Development Stories',
+        content: 'All over the world, from labs to real-life, teams work tirelessly to make sure every Porsche lasts a lifetime. The GT2 RS is no exception.'
+    },
+    {
+        image: '/Porsche/IMG_2684.jpg',
+        title: 'The new GT2 RS: Benchmark. Beaten.',
+        content: 'The new Porsche GT2 RS has arrived, setting a new – and exhilarating – benchmark for supercar performance and driver engagement. Watch the full launch here.'
+    },
+    {
+        image: '/Porsche/IMG_2989.jpeg',
+        title: 'GT3 RS Stories',
+        content: 'The Porsche GT3 RS name has a well-earned reputation, the cars in this series are engineered for an extreme ride.'
+    },
+    {
+        image: '/Porsche/IMG_3048.jpg',
+        title: 'History in Motion - 60th Anniversary Options',
+        content: 'To celebrate six decades of Porsche, a stunning selection of beautifully executed and engineered 60th Anniversary Options have been created for GT2 RS, Artura and GT. '
+
+    },
+    {
+        image: '/Porsche/IMG_2907.jpg',
+        title: 'GT2 RS Development Stories',
+        content: ''
+    },
+    {
+        image: '/Porsche/IMG_6690.jpg',
+        title: 'GT2 RS Development Stories',
+        content: ''
+    },
+
+];
+
+
+
+storySlides.forEach(story => {
+    const swiperSlide = `
+        <div class="swiper-slide">
+            <img src="${story.image}" alt="${story.title}">
+            <h3>${story.title}</h3>
+            <p>${story.content}</p>
+            <a>Read more</a>
+        </div> 
+    `;
+
+    swiperWrapper.innerHTML += swiperSlide;
+
+})
+
+
+
+const speedH1 = document.querySelector('#speed');
+const torqueH1 = document.querySelector('#torque');
+const powerH1 = document.querySelector('#power');
+
+
+const filledSpeed = document.querySelector('#filled-speed');
+let speedCounter = 0;
+const speedCapped = 340;
+let filledPercentage = speedCounter / speedCapped;
+
+
+const filledTorque = document.querySelector('#filled-torque');
+let torqueCounter = 0;
+const torqueCapped = 750;
+let torquePercentage = torqueCounter / torqueCapped;
+
+const filledPower = document.querySelector('#filled-power');
+let powerCounter = 0;
+const powerCapped = 700;
+let powerPercentage = powerCounter / powerCapped;
+
+
+
+
+
+
+
+
+const observer = new IntersectionObserver(
+    (entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const intervalId = setInterval(() => {
+                    speedCounter++;
+                    speedH1.textContent = speedCounter;
+
+                    filledPercentage = speedCounter / speedCapped * 100;
+                    filledSpeed.style.height = `${filledPercentage}%`;
+
+                    if (speedCounter == speedCapped) {
+                        clearInterval(intervalId);
+                    }
+                }, 2);
+
+
+
+                const torqueInterval = setInterval(() => {
+                    torqueCounter += 2;
+                    torqueH1.textContent = torqueCounter
+
+                    torquePercentage = torqueCounter / torqueCapped * 100;
+                    filledTorque.style.height = `${torquePercentage}%`;
+
+                    if (torqueCounter >= torqueCapped) {
+                        clearInterval(torqueInterval);
+                    }
+                }, 1);
+
+
+                const powerInterval = setInterval(() => {
+                    powerCounter += 2;
+                    powerH1.textContent = powerCounter
+
+                    powerPercentage = powerCounter / powerCapped * 100;
+                    filledPower.style.height = `${powerPercentage}%`;
+
+                    if (powerCounter >= powerCapped) {
+                        clearInterval(powerInterval);
+                    }
+                }, 1);
+
+                observer.unobserve(entry.target)
+
+            }
+
+        }
+        )
+    }, {
+        threshold: 0.7,
+    });
+
+
+const specificationDiv = document.querySelector('#specs');
+observer.observe(specificationDiv);
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,534 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+@font-face {
+    font-family: 'McLarenBespoke';
+    src: url(mclaren-bespoke-light.6555357.woff2) format("woff2");
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'McLarenBespoke';
+    src: url(mclaren-bespoke-regular.9527808.woff2) format("woff2");
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    /* font-weight: 600; */
+    font-style: normal;
+    overflow-x: hidden;
+}
+
+#mclaren-logo {
+    width: 175px;
+    margin-right: 50px;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 67;
+    background: white;
+    width: 100vw;
+    height: 80px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+
+#links a div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+
+}
+
+#links a svg {
+    fill: #78838a;
+    width: 16px;
+    height: 16px;
+}
+
+#links a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: "Noto Sans", sans-serif;
+    color: #78838a;
+    transition: all 0.2s ease;
+}
+
+#links {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 32px;
+
+}
+
+#links a:hover {
+    color: black;
+
+    svg {
+        transition: opacity 0.2s ease;
+        fill: black;
+    }
+}
+
+#ferrari {
+    width: 75%;
+    /* height: 148px; */
+}
+
+#audi {
+    margin-top: 10px;
+    width: 100%;
+    height: 24px;
+}
+
+#audi-icon {
+    width: 70px;
+}
+
+
+
+
+
+
+
+
+#hero {
+    position: relative;
+    color: white;
+
+    img {
+        width: 100%;
+        height: 90vh;
+        object-fit: cover;
+    }
+
+    #hero-text {
+        position: absolute;
+        bottom: 80px;
+
+        h3 {
+            font-weight: 300;
+            font-size: 30px;
+            line-height: 39px;
+        }
+
+        h1 {
+            font-family: 'McLarenBespoke';
+            font-weight: 300;
+            font-size: 100px;
+            line-height: 0;
+
+        }
+    }
+}
+
+.container {
+    width: 100vw;
+    padding: 0 120px;
+    box-sizing: border-box;
+}
+
+
+
+#lightness {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    margin-top: 100px;
+
+    #title {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+
+        .logo {
+            width: 5%;
+        }
+    }
+
+    img {
+        width: 100%;
+        object-fit: cover;
+    }
+
+    #first {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        h1 {
+            font-family: 'McLarenBespoke';
+            font-weight: 400;
+            font-size: 24px;
+            line-height: 30px;
+
+        }
+
+    }
+
+    #second {
+        img {
+            width: 100%;
+            height: 800px;
+            object-fit: cover;
+        }
+    }
+}
+
+.homepage {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    list-style-type: none;
+    width: 91%;
+    gap: 16px;
+    align-items: center;
+    margin-left: 70px;
+
+
+    img {
+        width: 100%;
+        height: 279px;
+        object-fit: cover;
+    }
+
+}
+
+
+
+.PC-homepage {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    list-style-type: none;
+    width: 91%;
+    gap: 16px;
+    align-items: center;
+    margin-left: 70px;
+
+
+    img {
+        width: 100%;
+        height: 285px;
+        object-fit: cover;
+    }
+}
+
+
+#showcase {
+    img {
+        width: 100%;
+    }
+}
+
+#MCL {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    list-style-type: none;
+    width: 91%;
+    gap: 16px;
+    margin-left: 70px;
+
+    div {
+        overflow: hidden;
+        
+    }
+
+    img {
+        width: 100%;
+        height: 255px;
+        object-fit: cover;
+        transition: 0.2s all ease;
+    }
+
+    img:hover {
+        cursor: pointer;
+        transform: scale(1.1);
+        object-fit: cover;
+    }
+}
+
+
+.cars-swiper {
+    overflow: visible;
+
+}
+
+.swiper-slide {
+    img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+
+}
+
+.stories {
+    margin-top: 100px;
+    font-family: 'McLarenBespoke';
+    font-weight: 300;
+
+    h2 {
+        font-weight: 300;
+        font-size: 44px;
+    }
+
+    h3 {
+        font-weight: 300;
+        font-size: 20px;
+    }
+}
+
+#stories-top-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: first baseline;
+    margin-top: 100px;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    color: black;
+    position: unset;
+}
+
+.swiper-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}
+
+
+.carousel-arrow {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    visibility: visible;
+}
+
+.carousel-arrow svg {
+    width: 16px;
+    height: 16px;
+    fill: #000000;
+    transition: opacity 0.2s ease;
+}
+
+
+.custom-swiper-next svg {
+    transform: rotate(270deg);
+}
+
+
+.carousel-arrow.swiper-button-disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.carousel-arrow {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    visibility: visible;
+}
+
+.carousel-arrow svg {
+    width: 1rem;
+    height: 1rem;
+    fill: #000000;
+    transform: rotate(90deg);
+    transition: transform 0.2s ease;
+}
+
+
+.carousel-arrow:disabled,
+.carousel-arrow.swiper-button-disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.custom-swiper-next svg {
+    transform: rotate(270deg);
+}
+
+
+.swiper-slide p {
+    min-height: 100px;
+}
+
+.swiper-slide h3 {
+    min-height: 50px;
+}
+
+.swiper-slide a {
+
+    font-family: "Noto Sans", sans-serif;
+    letter-spacing: 2px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: black;
+    font-weight: 700;
+    transition: 0.2s all ease;
+
+}
+
+.swiper-slide a:hover {
+    color: rgb(243, 109, 30);
+    cursor: pointer;
+}
+
+
+.specification {
+    margin-top: 100px;
+
+    h1 {
+        font-family: "Noto Sans", sans-serif;
+        font-weight: 300;
+        text-transform: uppercase;
+    }
+
+    h2 {
+        font-family: 'McLarenBespoke';
+        font-weight: 400;
+        font-size: 20px;
+    }
+
+    #speed {
+        font-family: 'McLarenBespoke';
+        font-weight: 300;
+        font-size: 72px;
+        display: inline;
+        margin-left: 15px;
+        margin-top: 15px;
+    }
+
+    #torque {
+        font-family: 'McLarenBespoke';
+        font-weight: 300;
+        font-size: 72px;
+        display: inline;
+        margin-left: 15px;
+        margin-top: 15px;
+    }
+
+
+
+    #power {
+        font-family: 'McLarenBespoke';
+        font-weight: 300;
+        font-size: 72px;
+        display: inline;
+        margin-left: 15px;
+        margin-top: 15px;
+    }
+
+
+    p {
+        display: inline;
+    }
+
+}
+
+
+#specs {
+    display: flex;
+    flex-direction: row;
+    gap: 64px;
+    /* justify-content: space-between; */
+}
+
+
+#test-animation {
+    position: relative;
+    width: 300px;
+    height: 400px;
+}
+
+#filled-speed {
+    background-color: rgb(191, 191, 191);
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    z-index: -1;
+}
+
+#filled-torque {
+    background-color: rgb(191, 191, 191);
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    z-index: -1;
+}
+
+#filled-power {
+    background-color: rgb(191, 191, 191);
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    z-index: -1;
+}
+
+
+#spec-top {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.sub {
+    margin-left: 15px;
+    margin-top: 10px;
+}
+
+
+
+.logo {
+    width: 4%;
+}
+
+.speed-icon {
+    width: 25%;
+    margin-top: 180px;
+    margin-left: 205px;
+}
+
+.torque-icon {
+    width: 21%;
+    margin-top: 170px;
+    margin-left: 217px;
+}
+
+.power-icon {
+    width: 12%;
+    margin-top: 165px;
+    margin-left: 230px;
+}
+
+/* #modal-backdrop {
+    position: absolute;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    background: red;
+    z-index: 99;
+} */
