@@ -2,38 +2,38 @@ const swiperWrapper = document.querySelector('.swiper-wrapper');
 
 const storySlides = [
     {
-        image: '/Porsche/IMG_6688.jpg',
+        image: './Porsche/IMG_6688.jpg',
         title: 'GT2 RS. Every limit can be surpassed.',
         content: 'GT2 RS. Every limit can be surpassed.'
     },
     {
-        image: '/Porsche/IMG_6691.jpg',
+        image: './Porsche/IMG_6691.jpg',
         title: 'GT2 RS Development Stories',
         content: 'All over the world, from labs to real-life, teams work tirelessly to make sure every Porsche lasts a lifetime. The GT2 RS is no exception.'
     },
     {
-        image: '/Porsche/IMG_2684.jpg',
+        image: './Porsche/IMG_2684.jpg',
         title: 'The new GT2 RS: Benchmark. Beaten.',
         content: 'The new Porsche GT2 RS has arrived, setting a new – and exhilarating – benchmark for supercar performance and driver engagement. Watch the full launch here.'
     },
     {
-        image: '/Porsche/IMG_2989.jpeg',
+        image: './Porsche/IMG_2989.jpeg',
         title: 'GT3 RS Stories',
         content: 'The Porsche GT3 RS name has a well-earned reputation, the cars in this series are engineered for an extreme ride.'
     },
     {
-        image: '/Porsche/IMG_3048.jpg',
+        image: './Porsche/IMG_3048.jpg',
         title: 'History in Motion - 60th Anniversary Options',
         content: 'To celebrate six decades of Porsche, a stunning selection of beautifully executed and engineered 60th Anniversary Options have been created for GT2 RS, Artura and GT. '
 
     },
     {
-        image: '/Porsche/IMG_2907.jpg',
+        image: './Porsche/IMG_2907.jpg',
         title: 'GT2 RS Development Stories',
         content: ''
     },
     {
-        image: '/Porsche/IMG_6690.jpg',
+        image: './Porsche/IMG_6690.jpg',
         title: 'GT2 RS Development Stories',
         content: ''
     },

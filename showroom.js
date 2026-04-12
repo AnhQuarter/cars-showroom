@@ -1,23 +1,23 @@
 
 const images = [
-    "/Mclaren/IMG_7096.jpg",
-    "/Mclaren/IMG_7088.jpg",
-    "/Mclaren/IMG_7091.jpg",
-    "/Mclaren/IMG_7102.jpeg",
-    "/Mclaren/IMG_7106.jpeg",
-    "/Mclaren/IMG_7104.jpeg",
-    "/Mclaren/IMG_7120.jpg",
-    "/Mclaren/IMG_7105.jpg",
-    "/Mclaren/IMG_7099.jpg",
-    "/Mclaren/IMG_7100.jpg",
-    "/Mclaren/IMG_7097.jpeg",
-    "/Mclaren/IMG_7115.jpg",
-    "/Mclaren/IMG_6585.jpg",
-    "/Mclaren/IMG_6598.jpeg",
-    "/Mclaren/IMG_6596.jpg",
-    "/Mclaren/IMG_6593.jpeg",
-    "/Mclaren/IMG_6586.jpeg",
-    "/Mclaren/IMG_2322.jpg",
+    "./Mclaren/IMG_7096.jpg",
+    "./Mclaren/IMG_7088.jpg",
+    "./Mclaren/IMG_7091.jpg",
+    "./Mclaren/IMG_7102.jpeg",
+    "./Mclaren/IMG_7106.jpeg",
+    "./Mclaren/IMG_7104.jpeg",
+    "./Mclaren/IMG_7120.jpg",
+    "./Mclaren/IMG_7105.jpg",
+    "./Mclaren/IMG_7099.jpg",
+    "./Mclaren/IMG_7100.jpg",
+    "./Mclaren/IMG_7097.jpeg",
+    "./Mclaren/IMG_7115.jpg",
+    "./Mclaren/IMG_6585.jpg",
+    "./Mclaren/IMG_6598.jpeg",
+    "./Mclaren/IMG_6596.jpg",
+    "./Mclaren/IMG_6593.jpeg",
+    "./Mclaren/IMG_6586.jpeg",
+    "./Mclaren/IMG_2322.jpg",
 
 ];
 
@@ -54,38 +54,38 @@ const swiperWrapper = document.querySelector('.swiper-wrapper');
 
 const storySlides = [
     {
-        image: '/Mclaren/IMG_7101.jpg',
+        image: './Mclaren/IMG_7101.jpg',
         title: '. Every limit can be surpassed.',
         content: '. Every limit can be surpassed.'
     },
     {
-        image: '/Mclaren/IMG_7119.jpg',
+        image: './Mclaren/IMG_7119.jpg',
         title: ' Development Stories',
         content: 'All over the world, from labs to real-life, teams work tirelessly to make sure every McLaren lasts a lifetime. The  is no exception.'
     },
     {
-        image: '/Mclaren/IMG_7112.jpg',
+        image: './Mclaren/IMG_7112.jpg',
         title: 'The new : Benchmark. Beaten.',
         content: 'The new McLaren  has arrived, setting a new – and exhilarating – benchmark for supercar performance and driver engagement. Watch the full launch here.'
     },
     {
-        image: '/Mclaren/IMG_2322.jpg',
+        image: './Mclaren/IMG_2322.jpg',
         title: '765LT Stories',
         content: 'The McLaren Longtail name has a well-earned reputation, the cars in this series are engineered for an extreme ride.'
     },
     {
-        image: '/Mclaren/IMG_6593.jpeg',
+        image: './Mclaren/IMG_6593.jpeg',
         title: 'History in Motion - 60th Anniversary Options',
         content: 'To celebrate six decades of McLaren, a stunning selection of beautifully executed and engineered 60th Anniversary Options have been created for , Artura and GT. '
 
     },
     {
-        image: '/Mclaren/IMG_6586.jpeg',
+        image: './Mclaren/IMG_6586.jpeg',
         title: ' Development Stories',
         content: ''
     },
     {
-        image: '/Mclaren/IMG_3507.jpeg',
+        image: './Mclaren/IMG_3507.jpeg',
         title: ' Development Stories',
         content: ''
     },

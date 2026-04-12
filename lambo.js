@@ -1,26 +1,25 @@
 
 const images = [
-  "/lambo/IMG_3075.jpg",
-  "/lambo/IMG_2595.jpg",
-  "/lambo/IMG_2843.jpg",
-  "/lambo/IMG_6221.jpg",
-  "/lambo/IMG_3086.jpg",
-  "/lambo/IMG_6224.jpg",
-  "/lambo/IMG_3071.jpg",
-  "/lambo/IMG_2557.jpg",
-  "/lambo/IMG_2521.jpg",
-  "/lambo/IMG_4470.jpg",
-  "/lambo/IMG_2547.jpg",
-  "/lambo/IMG_4474.jpg",
-  "/lambo/IMG_4466.jpg",
-  "/lambo/IMG_4471.jpg",
-  "/lambo/IMG_5258.jpg",
-  "/lambo/IMG_8783.jpg",
-  "/lambo/IMG_8787.jpg",
-  "/lambo/IMG_8815.jpg",
-  "/lambo/IMG_5943.jpg",
-  "/lambo/IMG_5944.jpg",
-
+  "./lambo/IMG_3075.jpg",
+  "./lambo/IMG_2595.jpg",
+  "./lambo/IMG_2843.jpg",
+  "./lambo/IMG_6221.jpg",
+  "./lambo/IMG_3086.jpg",
+  "./lambo/IMG_6224.jpg",
+  "./lambo/IMG_3071.jpg",
+  "./lambo/IMG_2557.jpg",
+  "./lambo/IMG_2521.jpg",
+  "./lambo/IMG_4470.jpg",
+  "./lambo/IMG_2547.jpg",
+  "./lambo/IMG_4474.jpg",
+  "./lambo/IMG_4466.jpg",
+  "./lambo/IMG_4471.jpg",
+  "./lambo/IMG_5258.jpg",
+  "./lambo/IMG_8783.jpg",
+  "./lambo/IMG_8787.jpg",
+  "./lambo/IMG_8815.jpg",
+  "./lambo/IMG_5943.jpg",
+  "./lambo/IMG_5944.jpg",
 ];
 
 const MCL_gallery = document.querySelector('#MCL');
@@ -63,38 +62,38 @@ const swiperWrapper = document.querySelector('.swiper-wrapper');
 
 const storySlides = [
     {
-        image: '/lambo/IMG_4466.jpg',
+        image: './lambo/IMG_4466.jpg',
         title: 'GT2 RS. Every limit can be surpassed.',
         content: 'GT2 RS. Every limit can be surpassed.'
     },
     {
-        image: '/lambo/IMG_4471.jpg ',
+        image: './lambo/IMG_4471.jpg ',
         title: 'GT2 RS Development Stories',
         content: 'All over the world, from labs to real-life, teams work tirelessly to make sure every Porsche lasts a lifetime. The GT2 RS is no exception.'
     },
     {
-        image: '/lambo/IMG_5258.jpg',
+        image: './lambo/IMG_5258.jpg',
         title: 'The new GT2 RS: Benchmark. Beaten.',
         content: 'The new Porsche GT2 RS has arrived, setting a new – and exhilarating – benchmark for supercar performance and driver engagement. Watch the full launch here.'
     },
     {
-        image: '/lambo/IMG_2512.jpg',
+        image: './lambo/IMG_2512.jpg',
         title: 'GT3 RS Stories',
         content: 'The Porsche GT3 RS name has a well-earned reputation, the cars in this series are engineered for an extreme ride.'
     },
     {
-        image: '/lambo/IMG_2513.jpg',
+        image: './lambo/IMG_2513.jpg',
         title: 'History in Motion - 60th Anniversary Options',
         content: 'To celebrate six decades of Porsche, a stunning selection of beautifully executed and engineered 60th Anniversary Options have been created for GT2 RS, Artura and GT. '
 
     },
     {
-        image: '/lambo/IMG_6223.jpg',
+        image: './lambo/IMG_6223.jpg',
         title: 'GT2 RS Development Stories',
         content: ''
     },
     {
-        image: '/lambo/IMG_2847.jpg',
+        image: './lambo/IMG_2847.jpg',
         title: 'GT2 RS Development Stories',
         content: ''
     },
