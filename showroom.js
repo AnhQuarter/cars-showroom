@@ -3,21 +3,33 @@ const images = [
     "./Mclaren/IMG_7096.jpg",
     "./Mclaren/IMG_7088.jpg",
     "./Mclaren/IMG_7091.jpg",
+    "./Mclaren/IMG_7101.jpg",
+    "./Mclaren/IMG_7119.jpg",
+    "./Mclaren/IMG_7103.jpg",
     "./Mclaren/IMG_7102.jpeg",
     "./Mclaren/IMG_7106.jpeg",
-    "./Mclaren/IMG_7104.jpeg",
+    "./Mclaren/IMG_7118.jpg",
+    "./Mclaren/IMG_7090.jpg",
+    "./Mclaren/IMG_7113.jpg",
+    "./Mclaren/IMG_7111.jpg",
+    "./Mclaren/IMG_7114.jpg",
+    "./Mclaren/IMG_7115.jpg",
+    "./Mclaren/IMG_7110.jpg",
     "./Mclaren/IMG_7120.jpg",
     "./Mclaren/IMG_7105.jpg",
     "./Mclaren/IMG_7099.jpg",
     "./Mclaren/IMG_7100.jpg",
     "./Mclaren/IMG_7097.jpeg",
-    "./Mclaren/IMG_7115.jpg",
-    "./Mclaren/IMG_6585.jpg",
+    "./Mclaren/IMG_7116.jpg",
+    "./Mclaren/IMG_6584.jpg",
     "./Mclaren/IMG_6598.jpeg",
     "./Mclaren/IMG_6596.jpg",
     "./Mclaren/IMG_6593.jpeg",
     "./Mclaren/IMG_6586.jpeg",
     "./Mclaren/IMG_2322.jpg",
+    "./Mclaren/IMG_2316.jpg",
+    "./Mclaren/IMG_2318.jpg",
+    "./Mclaren/IMG_2327.jpg",
 
 ];
 
@@ -33,7 +45,7 @@ images.forEach(image => {
         console.log(image);
         showcase.src = image;
         console.log(showcase.getBoundingClientRect().top + window.scrollY);
-        
+
 
         window.scrollTo({
             top: showcase.getBoundingClientRect().top + window.scrollY - 100,
