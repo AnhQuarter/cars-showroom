@@ -7,7 +7,7 @@ const images = [
     "./Ferrari/IMG_7243.jpg",
     "./Ferrari/IMG_7228.jpg",
     "./Ferrari/IMG_7266.jpg",
-    "./Ferrari/IMG_7220.jpg",
+    "./Ferrari/IMG_2817.jpg",
     "./Ferrari/IMG_7270.jpg",
     "./Ferrari/IMG_7268.jpg",
     "./Ferrari/IMG_5157.jpg",

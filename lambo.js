@@ -1,25 +1,32 @@
 
 const images = [
-  "./lambo/IMG_3075.jpg",
-  "./lambo/IMG_2595.jpg",
-  "./lambo/IMG_2843.jpg",
-  "./lambo/IMG_6221.jpg",
-  "./lambo/IMG_3086.jpg",
-  "./lambo/IMG_6224.jpg",
-  "./lambo/IMG_3071.jpg",
-  "./lambo/IMG_2557.jpg",
-  "./lambo/IMG_2521.jpg",
-  "./lambo/IMG_4470.jpg",
-  "./lambo/IMG_2547.jpg",
-  "./lambo/IMG_4474.jpg",
-  "./lambo/IMG_4466.jpg",
-  "./lambo/IMG_4471.jpg",
-  "./lambo/IMG_5258.jpg",
-  "./lambo/IMG_8783.jpg",
-  "./lambo/IMG_8787.jpg",
-  "./lambo/IMG_8815.jpg",
-  "./lambo/IMG_5943.jpg",
-  "./lambo/IMG_5944.jpg",
+    "./lambo/IMG_3075.jpg",
+    "./lambo/IMG_2595.jpg",
+    "./lambo/IMG_2843.jpg",
+    "./lambo/IMG_6221.jpg",
+    "./lambo/IMG_3086.jpg",
+    "./lambo/IMG_6224.jpg",
+    "./lambo/IMG_3071.jpg",
+    "./lambo/IMG_2853.jpg",
+    "./lambo/IMG_2521.jpg",
+     "./lambo/IMG_6204.jpg",
+    "./lambo/IMG_6225.jpg",
+    "./lambo/IMG_6220.jpg",
+    "./lambo/IMG_4470.jpg",
+    "./lambo/IMG_2547.jpg",
+    "./lambo/IMG_4474.jpg",
+    "./lambo/IMG_4466.jpg",
+    "./lambo/IMG_4471.jpg",
+    "./lambo/IMG_5258.jpg",
+    "./lambo/IMG_8783.jpg",
+    "./lambo/IMG_8787.jpg",
+    "./lambo/IMG_8815.jpg",
+    "./lambo/IMG_5943.jpg",
+    "./lambo/IMG_2557.jpg",
+    "./lambo/IMG_8817.jpg",
+    "./lambo/IMG_6821.jpg",
+    "./lambo/IMG_6819.jpg",
+    "./lambo/IMG_6578.jpg",
 ];
 
 const MCL_gallery = document.querySelector('#MCL');
@@ -34,7 +41,7 @@ images.forEach(image => {
         console.log(image);
         showcase.src = image;
         console.log(showcase.getBoundingClientRect().top + window.scrollY);
-        
+
 
         window.scrollTo({
             top: showcase.getBoundingClientRect().top + window.scrollY - 100,
@@ -196,8 +203,8 @@ const observer = new IntersectionObserver(
         }
         )
     }, {
-        threshold: 0.7,
-    });
+    threshold: 0.7,
+});
 
 
 const specificationDiv = document.querySelector('#specs');

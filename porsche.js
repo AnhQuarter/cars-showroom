@@ -1,3 +1,81 @@
+const images = [
+    "./Porsche/IMG_7654.jpg",
+    "./Porsche/IMG_7567.jpg",
+    "./Porsche/IMG_7613.jpg",
+    "./Porsche/IMG_7604.jpg",
+    "./Porsche/IMG_7605.jpg",
+    "./Porsche/IMG_7599.jpg",
+    "./Porsche/IMG_7596.jpg",
+    "./Porsche/IMG_7575.jpg",
+    "./Porsche/IMG_7592.jpg",
+    "./Porsche/IMG_7544.jpg",
+    "./Porsche/IMG_7598.jpg",
+    "./Porsche/IMG_7517.jpg",
+    "./Porsche/IMG_7527.jpg",
+    "./Porsche/IMG_7572.jpg",
+    "./Porsche/IMG_7638.jpg",
+    "./Porsche/IMG_7529.jpg",
+    "./Porsche/IMG_7532.jpg",   
+    "./Porsche/IMG_7618.jpg",
+    "./Porsche/IMG_7652.jpg",
+    "./Porsche/IMG_7540.jpg",
+    "./Porsche/IMG_7537.jpg",
+    "./Porsche/IMG_7525.jpg",
+    "./Porsche/IMG_7568.jpg",
+    "./Porsche/IMG_7534.jpg",
+    "./Porsche/IMG_7608.jpg",
+    "./Porsche/IMG_7518.jpg",
+    "./Porsche/IMG_7539.jpg",
+    "./Porsche/IMG_7555.jpg",
+    "./Porsche/IMG_7657.jpg",
+    "./Porsche/IMG_7553.jpg",
+    "./Porsche/IMG_6688.jpg",
+    "./Porsche/IMG_6689.jpg",
+    "./Porsche/IMG_6690.jpg",
+    "./Porsche/IMG_2683.jpg",
+    "./Porsche/2rs.jpg",
+    "./Porsche/IMG_6693.jpg",
+    "./Porsche/IMG_6694.jpg",
+    "./Porsche/IMG_2684.jpg",
+    "./Porsche/IMG_6691.jpg",
+    "./Porsche/IMG_2681.jpg",
+    "./Porsche/IMG_3331.jpg",
+    "./Porsche/IMG_3327.jpg",
+    './Porsche/IMG_2990.jpg',
+    './Porsche/IMG_3048.jpg',
+    './Porsche/IMG_3020.jpg',
+    './Porsche/IMG_3036.jpg',
+    './Porsche/IMG_3018.jpeg',
+    './Porsche/IMG_3034.jpg',
+    
+];
+
+const MCL_gallery = document.querySelector('#MCL');
+const showcase = document.querySelector('#showcase img');
+
+images.forEach(image => {
+    const img = document.createElement('img');
+
+    img.src = image;
+
+    img.addEventListener('click', () => {
+        console.log(image);
+        showcase.src = image;
+        console.log(showcase.getBoundingClientRect().top + window.scrollY);
+
+
+        window.scrollTo({
+            top: showcase.getBoundingClientRect().top + window.scrollY - 100,
+            behavior: "smooth",
+        })
+    })
+
+    const div = document.createElement('div');
+
+    div.append(img);
+    MCL_gallery.append(div);
+
+})
 const swiperWrapper = document.querySelector('.swiper-wrapper');
 
 const storySlides = [
@@ -17,7 +95,7 @@ const storySlides = [
         content: 'The new Porsche GT2 RS has arrived, setting a new – and exhilarating – benchmark for supercar performance and driver engagement. Watch the full launch here.'
     },
     {
-        image: './Porsche/IMG_2989.jpeg',
+        image: './Porsche/IMG_2990.jpg',
         title: 'GT3 RS Stories',
         content: 'The Porsche GT3 RS name has a well-earned reputation, the cars in this series are engineered for an extreme ride.'
     },
@@ -136,8 +214,8 @@ const observer = new IntersectionObserver(
         }
         )
     }, {
-        threshold: 0.7,
-    });
+    threshold: 0.7,
+});
 
 
 const specificationDiv = document.querySelector('#specs');
