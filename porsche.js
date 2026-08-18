@@ -7,7 +7,7 @@ const images = [
     "./Porsche/IMG_7599.jpg",
     "./Porsche/IMG_7596.jpg",
     "./Porsche/IMG_7575.jpg",
-    "./Porsche/IMG_7592.jpg",
+    "./Porsche/IMG_7552.jpg",
     "./Porsche/IMG_7544.jpg",
     "./Porsche/IMG_7598.jpg",
     "./Porsche/IMG_7517.jpg",

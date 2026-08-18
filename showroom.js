@@ -14,7 +14,7 @@ const images = [
     "./Mclaren/IMG_7111.jpg",
     "./Mclaren/IMG_7114.jpg",
     "./Mclaren/IMG_7110.jpg",
-    "./Mclaren/IMG_7090.jpg",
+    "./Mclaren/IMG_7115.jpg",
     "./Mclaren/IMG_7120.jpg",
     "./Mclaren/IMG_7105.jpg",
     "./Mclaren/IMG_7099.jpg",

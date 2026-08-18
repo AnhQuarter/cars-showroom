@@ -1,7 +1,7 @@
 
 const images = [
     "./lambo/IMG_3075.jpg",
-    "./lambo/IMG_2595.jpg",
+    "./lambo/IMG_8783.jpg",
     "./lambo/IMG_2843.jpg",
     "./lambo/IMG_6221.jpg",
     "./lambo/IMG_3086.jpg",
@@ -17,7 +17,7 @@ const images = [
     "./lambo/IMG_4474.jpg",
     "./lambo/IMG_4466.jpg",
     "./lambo/IMG_4471.jpg",
-    "./lambo/IMG_5258.jpg",
+    "./lambo/IMG_5257.jpg",
     "./lambo/IMG_8783.jpg",
     "./lambo/IMG_8787.jpg",
     "./lambo/IMG_8815.jpg",

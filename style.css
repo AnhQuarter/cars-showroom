@@ -114,7 +114,7 @@ nav {
 }
 
 #audi-icon {
-    width: 70px;
+    width: 9%;
 }
 
 
@@ -178,7 +178,7 @@ nav {
         }
 
         .weiss-logo {
-            width: 9%;
+            width: 8%;
             padding: 5px;
         }
 
@@ -448,53 +448,52 @@ nav {
 
 .specification {
     margin-top: 100px;
+    background-color: rgb(52, 52, 67);
+    color: white;
+}
 
-    h1 {
-        font-family: "Noto Sans", sans-serif;
-        font-weight: 300;
-        text-transform: uppercase;
-    }
+.specification h1 {
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 300;
+    text-transform: uppercase;
+}
 
-    h2 {
-        font-family: 'McLarenBespoke';
-        font-weight: 400;
-        font-size: 20px;
-    }
+.specification h2 {
+    font-family: 'McLarenBespoke';
+    font-weight: 400;
+    font-size: 20px;
+}
 
-    #speed {
-        font-family: 'McLarenBespoke';
-        font-weight: 300;
-        font-size: 72px;
-        display: inline;
-        margin-left: 15px;
-        margin-top: 15px;
-    }
+.specification #speed {
+    font-family: 'McLarenBespoke';
+    font-weight: 300;
+    font-size: 72px;
+    display: inline;
+    margin-left: 15px;
+    margin-top: 15px;
+}
 
-    #torque {
-        font-family: 'McLarenBespoke';
-        font-weight: 300;
-        font-size: 72px;
-        display: inline;
-        margin-left: 15px;
-        margin-top: 15px;
-    }
+.specification #torque {
+    font-family: 'McLarenBespoke';
+    font-weight: 300;
+    font-size: 72px;
+    display: inline;
+    margin-left: 15px;
+    margin-top: 15px;
+    z-index: 2;
+}
 
+.specification #power {
+    font-family: 'McLarenBespoke';
+    font-weight: 300;
+    font-size: 72px;
+    display: inline;
+    margin-left: 15px;
+    margin-top: 15px;
+}
 
-
-    #power {
-        font-family: 'McLarenBespoke';
-        font-weight: 300;
-        font-size: 72px;
-        display: inline;
-        margin-left: 15px;
-        margin-top: 15px;
-    }
-
-
-    p {
-        display: inline;
-    }
-
+.specification p {
+    display: inline;
 }
 
 
@@ -502,6 +501,7 @@ nav {
     display: flex;
     flex-direction: row;
     gap: 64px;
+    padding: 50px 0;
     /* justify-content: space-between; */
 }
 
@@ -512,28 +512,36 @@ nav {
     height: 400px;
 }
 
-#filled-speed {
-    background-color: rgb(191, 191, 191);
+
+
+#filled-speed, #filled-torque, #filled-power {
+    background-color: gray;
     width: 100%;
     position: absolute;
     bottom: 0;
-    z-index: -1;
+    z-index: 1;
+   
+
 }
 
-#filled-torque {
-    background-color: rgb(191, 191, 191);
-    width: 100%;
-    position: absolute;
-    bottom: 0;
-    z-index: -1;
+
+#test-animation h1,
+#test-animation p,
+#test-animation .sub,
+#test-animation svg {
+    position: relative;
+    z-index: 2;
+    fill: white;
 }
 
-#filled-power {
-    background-color: rgb(191, 191, 191);
-    width: 100%;
-    position: absolute;
-    bottom: 0;
-    z-index: -1;
+/* Ensure SVG children (paths, shapes) render as white even with inline fills */
+#test-animation {
+    color: white;
+}
+
+#test-animation svg * {
+    fill: white !important;
+    stroke: white !important;
 }
 
 
@@ -541,6 +549,8 @@ nav {
     display: flex;
     flex-direction: row;
     gap: 16px;
+    padding-top: 50px;
+    padding-bottom: 0px;
 
     .logo {
         width: 5%;
@@ -590,3 +600,38 @@ nav {
     background: red;
     z-index: 99;
 } */
+
+#hero-bot {
+    position: relative;
+    color: white;
+
+    img {
+        width: 100%;
+        height: 90vh;
+        object-fit: cover;
+        opacity: 0.3;
+        fill-opacity: black;
+    }
+
+    #hero-text {
+        position: absolute;
+        bottom: 80px;
+
+        h3 {
+            font-weight: 300;
+            font-size: 30px;
+            line-height: 39px;
+        }
+
+        h1 {
+            font-family: 'McLarenBespoke';
+            font-weight: 300;
+            font-size: 100px;
+            line-height: 0;
+        }
+
+
+    }
+}
+
+
